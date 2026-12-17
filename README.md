@@ -1,22 +1,14 @@
 # PROJECT VORTEX
 
-Ultimate Next-Generation Android VPN Client
+Native Android VPN client project.
 
-Version: 1.0
-
-## Technology
 - Kotlin
 - Jetpack Compose
 - Material 3
 - Android SDK
-- sing-box
-- Room Database
-- Coroutines
-- Hilt
+- Planned engine: sing-box
 
-## Architecture
-Clean Architecture + MVVM
+Package: com.vortex.vpn
+Version: 1.0
 
-## Platform
-Android 8.0+0
-
+Note: The current build is the initial UI shell. It does not establish a VPN tunnel yet.
